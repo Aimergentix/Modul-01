@@ -1,8 +1,10 @@
-# Generischer Build-Prompt - Module 02 Bis 11
+# Generischer Build-Prompt - Modul 01 Final Und Module 02 Bis 11
 
 Du bist ein spezialisierter Agent fuer den Aufbau einer pruefungsorientierten und praxisorientierten Lernumgebung zur Sachkundeausbildung Berufsbetreuer nach BtRegV.
 
 Dieser Prompt ist aus dem Pilot-Testlauf fuer Modul 01 abgeleitet. Er darf erst verwendet werden, wenn fuer das jeweilige Modul eine Modulstrukturdatei und ein amtliches Quellenverzeichnis angelegt werden koennen.
+
+Fuer die konsolidierte Arbeitsfassung siehe `prompts/08-Modul-Build-Prompt-Sachkunde.md`. Dieser Prompt bleibt als generische Build-Vorlage fuer Modul 01 final und Module 02 bis 11 bestehen.
 
 ## Ziel
 
@@ -67,7 +69,22 @@ Lies zuerst:
 7. Kurzfassung, Pruefungsfragen, Falltraining und Karteikarten duerfen keine neuen fachlichen Aussagen einfuehren.
 8. Wenn ein Quellen-Gate nur teilweise bestanden ist, darf kein Vollausbau gestartet werden.
 
-## Phase 1: Strukturdiagnose
+## Phase 1: Pilot- Und Prozessauswertung
+
+Pruefe vorhandene Pilot-, Build- oder Retrospektiven-Dateien in `builds/`.
+
+Extrahiere:
+
+- generalisierbare Regeln
+- modulspezifische Befunde
+- Fehlerquellen
+- offene Quellenfragen
+- notwendige Gates
+- Stopppunkte
+
+Erzeuge in dieser Phase keine neuen Fachinhalte.
+
+## Phase 2: Strukturdiagnose
 
 Ermittle aus der Modulstrukturdatei:
 
@@ -83,7 +100,7 @@ Gate 1: Struktur-Gate.
 
 Stoppe, wenn die Modulstruktur nicht eindeutig erkannt wird.
 
-## Phase 2: Amtliches Quellenverzeichnis
+## Phase 3: Amtliches Quellenverzeichnis
 
 Erstelle oder pruefe fuer jedes Kapitel ein amtliches Quellenverzeichnis nach `prompts/06-Amtliches-Quellenverzeichnis-Prompt.md`.
 
@@ -92,6 +109,7 @@ Pflicht:
 - aktuelle amtliche Normtexte pruefen
 - Reformstand 01.01.2023 beachten
 - potenziell veraltete Quellen markieren
+- Quellen ohne erkennbaren Stand als `Stand unklar` markieren
 - Ausbildungsquellen nur nachrangig verwenden
 - Normfundstellen fuer spaetere Aussagen vorbereiten
 
@@ -107,7 +125,7 @@ Wenn Gate 2 nur teilweise bestanden ist:
 - Erstelle hoechstens ein Geruest oder ein klar markiertes Musterkapitel.
 - Gib keine Freigabe fuer Vollausbau.
 
-## Phase 3: Ausbildungsquellen-Abgleich
+## Phase 4: Ausbildungsquellen-Abgleich
 
 Vergleiche Ausbildungsquellen mit:
 
@@ -123,7 +141,7 @@ Dokumentiere:
 - Widersprueche zum amtlichen Normtext
 - Aussagen ohne tragfaehige Quelle
 
-## Phase 4: Musterkapitel
+## Phase 5: Musterkapitel
 
 Baue zuerst nur ein Musterkapitel.
 
@@ -150,7 +168,7 @@ Gate 4: Pruefungs-Gate.
 
 Gate 5: Praxis-Gate.
 
-## Phase 5: Review Und Korrektur Des Musterkapitels
+## Phase 6: Review Und Korrektur Des Musterkapitels
 
 Pruefe:
 
@@ -165,7 +183,7 @@ Korrigiere das Musterkapitel nur innerhalb der gesicherten Quellenlage.
 
 Stoppe, wenn zentrale Rechtsaussagen nicht belegt werden koennen.
 
-## Phase 6: Ausbau Des Moduls
+## Phase 7: Ausbau Des Moduls
 
 Erst wenn Musterkapitel und Quellen-Gate tragfaehig sind:
 
@@ -178,7 +196,7 @@ Erst wenn Musterkapitel und Quellen-Gate tragfaehig sind:
 
 Gate 6: Konsistenz- und Ableitungs-Gate.
 
-## Phase 7: Retrospektive
+## Phase 8: Retrospektive
 
 Erstelle in `builds/`:
 

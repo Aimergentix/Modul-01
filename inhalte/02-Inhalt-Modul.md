@@ -15,6 +15,8 @@ Quelle: https://www.gesetze-im-internet.de/btregv/anlage.html
 
 ## Weitere primäre Quellen:
 
+    BGB § 1814 – § 1881 (Rechtliche Betreuung)
+
     BGB – Bürgerliches Gesetzbuch https://www.gesetze-im-internet.de/bgb/
 
     BtRegV – Verordnung über die Registrierung von beruflichen Betreuern https://www.gesetze-im-internet.de/btregv/

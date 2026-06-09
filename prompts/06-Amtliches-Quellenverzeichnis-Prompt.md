@@ -10,6 +10,8 @@ Erstelle vor jeder fachlichen Ausarbeitung ein amtliches Quellenverzeichnis fuer
 
 Das Quellenverzeichnis ist ein vorgeschaltetes Qualitaetsartefakt. Es entscheidet, ob ein Kapitel fachlich ausgearbeitet werden darf.
 
+Dieser Prompt ist fuer die finale Bearbeitung von Modul 01 und als Vorphase fuer Module 02 bis 11 zu verwenden.
+
 ## Eingaben
 
 Lies zuerst:
@@ -33,6 +35,8 @@ Primaere fachliche Quellen sind amtliche Quellen, insbesondere:
 - gerichtliche Entscheidungen nur, wenn sie als solche eindeutig nachgewiesen sind
 
 Ausbildungsquellen, Skripte, Markdown-Konvertierungen, Verbaende, Fachportale und Notizen sind nachrangig. Sie duerfen Hinweise geben, aber keine finale Rechtsaussage allein tragen.
+
+Wenn eine Aussage nur durch eine Ausbildungsquelle belegbar ist, markiere sie als `nicht final belegbar` und verwende sie nicht als finale Aussage.
 
 ## Reform- Und Aktualitaetsregel
 
@@ -104,7 +108,7 @@ Stoppe vor fachlicher Ausarbeitung, wenn:
 - Ausbildungsquellen die einzige fachliche Grundlage waeren,
 - Normzitate widerspruechlich oder vermutlich veraltet sind.
 
-In diesem Fall erzeuge nur das Quellenverzeichnis mit Korrektur- und Recherchebedarf.
+In diesem Fall erzeuge nur das Quellenverzeichnis mit Korrektur- und Recherchebedarf. Starte keine Kapitelkorrektur und keinen Vollausbau.
 
 ## Abschluss
 

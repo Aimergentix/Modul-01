@@ -27,6 +27,9 @@ Diese Datei beschreibt, wie die Prompt-Artefakte genutzt werden, um Modul-Lernma
 7. Fuer spaetere Module:
    - `Modul-01/prompts/07-Generischer-Build-Prompt-Module-02-bis-11.md` als Vorlage verwenden
 
+8. Konsolidierter Modul-Build-Prompt:
+   - `Modul-01/prompts/08-Modul-Build-Prompt-Sachkunde.md`
+
 ## Kleiner Testlauf
 
 Der erste Testlauf soll nicht ganz Modul-01 erzeugen.

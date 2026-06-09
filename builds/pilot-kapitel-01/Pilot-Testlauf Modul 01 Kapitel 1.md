@@ -1,6 +1,6 @@
 # Pilot-Testlauf Modul 01 - Kapitel 1
 
-Status: Reviewbeduerftige Arbeitsfassung fuer einen begrenzten Pilot-Testlauf. Keine finale juristische Pruefung. Vor weiterer Ausarbeitung ist ein amtliches Quellenpaket zu erstellen.
+Status: Reviewbeduerftige Arbeitsfassung fuer einen begrenzten Pilot-Testlauf. Keine finale juristische Pruefung. Vor jeder weiteren fachlichen Ausarbeitung ist `prompts/06-Amtliches-Quellenverzeichnis-Prompt.md` anzuwenden.
 
 ## 1. Strukturdiagnose
 
@@ -36,6 +36,7 @@ Status: Reviewbeduerftige Arbeitsfassung fuer einen begrenzten Pilot-Testlauf. K
 - Amtlicher Volltext der in der Ausbildungsquelle genannten Normen, insbesondere BGB, FamFG, BtOG, BtRegV, RPflG und gegebenenfalls UN-BRK.
 - Original-PDF `GBB Skript Modul 01 - Betreuerbestellung -.pdf`, soweit nur die Markdown-Konvertierung vorliegt.
 - Aktualitaet der in der Ausbildungsquelle wiedergegebenen Normzitate und Reformhinweise.
+- Quellen vor dem 01.01.2023 sind wegen der Reform des Vormundschafts- und Betreuungsrechts als potenziell veraltet zu markieren.
 
 ### Fehlende Quellen
 
@@ -81,12 +82,13 @@ Nach Bearbeitung dieses Musterkapitels soll die lernende Person:
   - Das erste Thema lautet `Betreuerbestellung: Voraussetzungen, Verfahren, Sachverhaltsermittlung`.
   - Die Ausbildungsquelle enthaelt Passagen zu § 23 BtOG, § 1814 BGB, § 278 FamFG, § 279 FamFG, § 280 FamFG, § 276 FamFG, § 294 Abs. 3 FamFG, § 1816 Abs. 3 und 6 BGB sowie § 15 RPflG.
   - Review-Entscheidung: Alle Inhalte aus Kapitel 1 sind pruefungszentral.
-- Review-korrigierte Aussagen:
+- Review-korrigierte Aussagen mit noch zu erstellendem amtlichem Quellenverzeichnis:
   - Die Registrierung nach § 23 BtOG ist die oeffentlich-rechtliche Statusvoraussetzung fuer den Berufszugang als beruflicher Betreuer.
   - Die Registrierung erfolgt nach § 24 Abs. 3 BtOG durch Verwaltungsakt der Stammbehoerde und gilt bundesweit.
   - Berufliche Betreuer sind nach § 19 Abs. 2 BtOG natuerliche Personen, die rechtliche Betreuungen beruflich fuehren und nach § 24 BtOG registriert sind oder vorlaeufig registriert gelten.
   - Die gerichtliche Bestellung ist die funktionale Zuweisung der konkreten Betreuungsfuehrung im Einzelfall; fuer Auswahl und Eignung ist § 1816 BGB zentral.
   - Ein registrierter Betreuer hat keinen Anspruch auf Bestellung; bei der Bestellung prueft das Betreuungsgericht die konkrete Eignung fuer den angeordneten Aufgabenkreis.
+  - Status dieser Aussagen: fachlich plausibilisierte Review-Korrektur, aber vor finaler Lernfassung durch amtliches Quellenverzeichnis mit Normfundstellen abzusichern.
 - Noch zu pruefende Aussagen:
   - Ob die wiedergegebenen Normtexte und Reformhinweise vollstaendig aktuell sind.
   - Welche Aussagen aus der Ausbildungsquelle durch amtliche Normfundstellen und/oder Quellenabschnittsmarkierungen belastbar belegt werden koennen.
@@ -282,7 +284,7 @@ Es wird keine Freigabe fuer den Vollausbau von Modul 01 erteilt.
 
 Empfohlene naechste Review-Schritte:
 
-1. Amtliches Quellenpaket fuer alle genannten Vorschriften erstellen.
+1. `prompts/06-Amtliches-Quellenverzeichnis-Prompt.md` anwenden und ein amtliches Quellenverzeichnis fuer Kapitel 1 erstellen.
 2. Original-PDF gegen die Markdown-Konvertierung abgleichen.
 3. Kapitel 1 nach `inhalte/02-Inhalt-Modul.md` fuehren und Quellenabschnitte entsprechend markieren.
 4. Jede finale Aussage mit Normfundstelle und/oder Quellenabschnittsmarkierung versehen.
